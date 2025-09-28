@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [myminicas Service Tests]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="All Service Unit Tests(failed)" verbose="0">
+    <classes>
+      <class name="runner.CheckerServiceTest">
+        <methods>
+          <include name="testProcessLoanApproval_Success_PersonalLoan"/>
+          <include name="testProcessLoanApproval_Success_HousingLoan"/>
+          <include name="testProcessLoanApproval_Failure_UnemployedStatus"/>
+          <include name="testProcessLoanApproval_Failure_NegativeLoanAmount"/>
+          <include name="testProcessLoanApproval_Failure_HighAmountForEducationLoan"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- runner.CheckerServiceTest -->
+      <class name="runner.LoanStatusServiceTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="testGetLoanByNumber_Success"/>
+        </methods>
+      </class> <!-- runner.LoanStatusServiceTest -->
+    </classes>
+  </test> <!-- All Service Unit Tests(failed) -->
+</suite> <!-- Failed suite [myminicas Service Tests] -->

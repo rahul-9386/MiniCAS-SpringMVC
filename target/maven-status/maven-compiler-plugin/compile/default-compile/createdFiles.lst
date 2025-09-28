@@ -1,0 +1,16 @@
+com\myminicas\controller\LoginServlet.class
+com\myminicas\model\LoanApplication.class
+com\myminicas\service\MakerService.class
+com\myminicas\controller\ErrorServlet.class
+com\myminicas\model\User.class
+com\myminicas\controller\LoanStatusServlet.class
+com\myminicas\dao\LoanDAO.class
+com\myminicas\service\LoginService.class
+com\myminicas\controller\CheckerServlet.class
+com\myminicas\dao\UserDAO.class
+com\myminicas\model\Customer.class
+com\myminicas\service\CheckerService.class
+com\myminicas\util\DBConnection.class
+com\myminicas\service\LoanStatusService.class
+com\myminicas\dao\CustomerDAO.class
+com\myminicas\controller\MakerServlet.class

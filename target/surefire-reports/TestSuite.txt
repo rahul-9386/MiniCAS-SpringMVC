@@ -1,0 +1,28 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 20, Failures: 6, Errors: 0, Skipped: 0, Time elapsed: 2.925 s <<< FAILURE! - in TestSuite
+testProcessLoanApproval_Failure_HighAmountForEducationLoan(runner.CheckerServiceTest)  Time elapsed: 0.009 s  <<< FAILURE!
+org.example.exceptions.LoanNotApprovedException: DBR (Debt Burden Ratio) exceeds 40% limit.
+	at runner.CheckerServiceTest.testProcessLoanApproval_Failure_HighAmountForEducationLoan(CheckerServiceTest.java:124)
+
+testProcessLoanApproval_Failure_NegativeLoanAmount(runner.CheckerServiceTest)  Time elapsed: 0.002 s  <<< FAILURE!
+org.example.exceptions.LoanNotApprovedException: DBR (Debt Burden Ratio) exceeds 40% limit.
+	at runner.CheckerServiceTest.testProcessLoanApproval_Failure_NegativeLoanAmount(CheckerServiceTest.java:149)
+
+testProcessLoanApproval_Failure_UnemployedStatus(runner.CheckerServiceTest)  Time elapsed: 0.002 s  <<< FAILURE!
+org.example.exceptions.LoanNotApprovedException: DBR (Debt Burden Ratio) exceeds 40% limit.
+	at runner.CheckerServiceTest.testProcessLoanApproval_Failure_UnemployedStatus(CheckerServiceTest.java:137)
+
+testProcessLoanApproval_Success_HousingLoan(runner.CheckerServiceTest)  Time elapsed: 0 s  <<< FAILURE!
+org.example.exceptions.LoanNotApprovedException: DBR (Debt Burden Ratio) exceeds 40% limit.
+	at runner.CheckerServiceTest.testProcessLoanApproval_Success_HousingLoan(CheckerServiceTest.java:113)
+
+testProcessLoanApproval_Success_PersonalLoan(runner.CheckerServiceTest)  Time elapsed: 0.002 s  <<< FAILURE!
+org.example.exceptions.LoanNotApprovedException: DBR (Debt Burden Ratio) exceeds 40% limit.
+	at runner.CheckerServiceTest.testProcessLoanApproval_Success_PersonalLoan(CheckerServiceTest.java:162)
+
+testGetLoanByNumber_Success(runner.LoanStatusServiceTest)  Time elapsed: 0.001 s  <<< FAILURE!
+java.lang.AssertionError: expected object to not be null
+	at runner.LoanStatusServiceTest.testGetLoanByNumber_Success(LoanStatusServiceTest.java:37)
+
